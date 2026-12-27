@@ -330,8 +330,8 @@ async function init(list){
 $('download').onclick=()=>{
  const body=panel(T('Скачать Pulse','Download Pulse'));
  const win=document.createElement('a');
- win.href=(mirrorHost?serverRoot:'')+'/download';win.download='Pulse-Setup-2.8.0.exe';win.className='platform';
- win.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l8-1v7H2zm9-1.2L22 2v9H11zM2 12h8v8l-8-1zm9 0h11v10l-11-1.8z"/></svg><div>Windows <small>2.8.0 · x64 · 159 '+T('МБ','MB')+'</small></div>'+icon('download');
+ win.href=(mirrorHost?serverRoot:'')+'/download';win.download='Pulse-Setup-2.8.1.exe';win.className='platform';
+ win.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l8-1v7H2zm9-1.2L22 2v9H11zM2 12h8v8l-8-1zm9 0h11v10l-11-1.8z"/></svg><div>Windows <small>2.8.1 · x64 · 159 '+T('МБ','MB')+'</small></div>'+icon('download');
  win.title=T('Скачать установщик для Windows','Download Windows installer');
  const android=document.createElement('div');android.className='platform soon';
  android.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>Android <span>'+T('Скоро','Coming soon')+'</span>';

@@ -1,7 +1,7 @@
 'use strict';
 // Bump the shell revision when deploying changes to the static player.
 const prefix='pulse-web-'+new URL(self.registration.scope).pathname+':';
-const revision=prefix+'shell-1',audio=prefix+'originals-1';
+const revision=prefix+'shell-2',audio=prefix+'originals-1';
 const shell=['./','style.css','player.js','visual.js','audio.js','video.js','tracks.json','model.json','genres.json'];
 const pictures=['logo.png','pool.png','word.png','favicon.ico'];
 const absolute=file=>new URL(file,self.registration.scope).href;
