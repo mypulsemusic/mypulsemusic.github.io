@@ -1,0 +1,98 @@
+[
+  {
+    "id": "local:air00",
+    "title": "Magenta Skyline",
+    "artist": "Pulse Originals",
+    "duration": 105
+  },
+  {
+    "id": "local:air01",
+    "title": "Midnight Ferry",
+    "artist": "Pulse Originals",
+    "duration": 105
+  },
+  {
+    "id": "local:air02",
+    "title": "Helix Drive",
+    "artist": "Pulse Originals",
+    "duration": 95
+  },
+  {
+    "id": "local:air03",
+    "title": "Snow on Glass",
+    "artist": "Pulse Originals",
+    "duration": 116
+  },
+  {
+    "id": "local:air04",
+    "title": "Solar Circuit",
+    "artist": "Pulse Originals",
+    "duration": 99
+  },
+  {
+    "id": "local:air05",
+    "title": "Distant Signals",
+    "artist": "Pulse Originals",
+    "duration": 96
+  },
+  {
+    "id": "local:air06",
+    "title": "Comet Trail",
+    "artist": "Pulse Originals",
+    "duration": 91
+  },
+  {
+    "id": "local:air07",
+    "title": "Waterline",
+    "artist": "Pulse Originals",
+    "duration": 110
+  },
+  {
+    "id": "local:air08",
+    "title": "Cherry Transit",
+    "artist": "Pulse Originals",
+    "duration": 101
+  },
+  {
+    "id": "local:air09",
+    "title": "Lavender Tape",
+    "artist": "Pulse Originals",
+    "duration": 99
+  },
+  {
+    "id": "local:air10",
+    "title": "Ultraviolet",
+    "artist": "Pulse Originals",
+    "duration": 93
+  },
+  {
+    "id": "local:air11",
+    "title": "Paper Satellites",
+    "artist": "Pulse Originals",
+    "duration": 113
+  },
+  {
+    "id": "local:air12",
+    "title": "Coral Bay",
+    "artist": "Pulse Originals",
+    "duration": 97
+  },
+  {
+    "id": "local:air13",
+    "title": "City Rain",
+    "artist": "Pulse Originals",
+    "duration": 93
+  },
+  {
+    "id": "local:air14",
+    "title": "Afterglow",
+    "artist": "Pulse Originals",
+    "duration": 109
+  },
+  {
+    "id": "local:air15",
+    "title": "Pale Orbit",
+    "artist": "Pulse Originals",
+    "duration": 119
+  }
+]

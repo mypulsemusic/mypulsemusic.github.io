@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101014"><title>Pulse — твоя музыка</title><link rel="icon" href="favicon.ico"><link rel="stylesheet" href="style.css"></head>
+<body inert>
+<aside>
+<div class="brand"><img src="logo.png" alt=""><img src="word.png" alt="Pulse"></div>
+<div class="lang"><small>Медиатека</small><button id="lang">RU | EN</button></div>
+<nav>
+<button data-tab="home" data-i="home" class="on">Главная</button>
+<button data-tab="radio" data-i="radio">Радио</button>
+<button data-tab="likes" data-i="heart">Любимые</button>
+<button data-tab="recent" data-i="clock">Недавние</button>
+<button data-tab="queue" data-i="list">Очередь</button>
+<button data-tab="mine" data-i="note">Моя музыка</button>
+<button data-tab="sets" data-i="list">Плейлисты</button></nav>
+<div class="space"></div>
+<button id="download" data-i="download" title="Скачать для ПК">Скачать для ПК</button><button id="add" data-i="plus">Добавить файлы</button><input id="files" type="file" accept="audio/*" multiple hidden>
+
+</aside>
+<main>
+<header><form id="search"><span data-i="search"></span><input type="search" id="query" placeholder="Песня, исполнитель или ссылка YouTube" autocomplete="off" aria-label="Поиск"><button type="button" id="paste" title="Вставить" data-i="list">Вставить</button><button>Найти</button></form><div id="suggest" hidden></div></header>
+<section id="hero">
+<div id="frost" aria-hidden="true"></div><canvas id="water"></canvas><canvas id="sea"></canvas>
+<div class="tools"><button id="cover" class="on" data-i="disc">Обложка</button><button id="eq" data-i="wave">Эквалайзер</button><button id="movie" data-i="play">Видео</button></div>
+<canvas id="spectrum" aria-hidden="true"></canvas><div id="styles" role="group"></div>
+<div id="disc"><canvas id="ring"></canvas><img id="art" draggable="false" alt="Обложка трека"></div>
+<div id="caption"><small id="badge">Твой Pulse</small><h1 id="title">Magenta Skyline</h1><span id="artist">Pulse Originals</span></div>
+</section>
+<section id="library" hidden><div class="heading"><h2 id="heading"></h2><button id="start" data-i="play">Слушать</button></div><div id="filters"></div><div id="actions"></div><div id="results"></div></section>
+</main>
+<div id="ytBox" hidden><div id="yt"></div><div id="ytStatus"></div><div id="ytControls"></div></div>
+<section id="side"><div class="heading"><h2>Очередь</h2><span id="count"></span></div><div id="queue"></div></section>
+<footer>
+<div class="info"><img id="thumb" alt=""><div><b id="name"></b><span id="by"></span></div><button id="like" data-i="heart" title="В любимые"></button></div>
+<div class="transport"><div class="buttons">
+<button id="shuffle" data-i="shuffle" title="Перемешать"></button><button id="prev" data-i="prev" title="Предыдущая"></button><button id="play" title="Воспроизвести" data-i="play"></button><button id="next" data-i="next" title="Следующая"></button><button id="repeat" data-i="repeat" title="Повторить"></button></div>
+<div class="seek"><time id="now">0:00</time><input id="pos" type="range" min="0" max="100" value="0" step=".01" aria-label="Перемотка"><time id="end"></time></div></div>
+<div class="vol"><button id="sound" data-i="wave">AI SOUND</button><button id="mute" data-i="volume" title="Звук"></button><input id="volume" aria-label="Громкость" type="range" min="0" max="1" step=".01" value=".65"></div>
+</footer>
+
+<dialog id="panel"><div class="heading"><h2 id="panelTitle"></h2><button data-i="close" title="Закрыть" onclick="$('panel').close()"></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<audio id="audio" preload="none"></audio><script src="player.js"></script>
+<script src="audio.js"></script><script src="video.js"></script><script src="visual.js"></script><script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./offline.js',{updateViaCache:'none'}).catch(()=>{});
+</script></body></html>
